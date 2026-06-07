@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-rj_3$aklt5_-yf5&lff+l3nd_rdpg*9hbo=2*)a72l_rf(=vps
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
@@ -125,6 +125,8 @@ SESSION_SAVE_EVERY_REQUEST = True
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
 STATIC_URL = 'static/'
+
+STATIC_ROOT = BASE_DIR / 'staticfiles'
 
 STATICFILES_DIRS = [
     BASE_DIR / "static",
